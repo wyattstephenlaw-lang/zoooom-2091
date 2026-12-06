@@ -37,6 +37,7 @@ jobs:
         with:
           combine: true
           target: ${{ matrix.config.target }}
+          path: zoooom-2091
 
   package:
     name: Package builds
